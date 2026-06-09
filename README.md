@@ -1,17 +1,32 @@
-# React + Vite
+# CineVerse - Premium Movie Search Engine (Day 17)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A state-of-the-art, high-fidelity Movie Search Engine built with **React** and styled with a glassmorphism dark cinematic interface. It is configured in **Zero-Credential Local Database Mode**, operating fully offline and setup-free. No TMDB API key, OTP validation, or internet connection is required.
 
-Currently, two official plugins are available:
+## 🌟 Key Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **Zero-Credential Mode**: Run the app instantly! Uses a built-in high-fidelity movie database containing a curated list of blockbusters, including descriptions, ratings, categories, runtimes, cast, and poster links.
+- **Local Query Engine**: The search bar queries movie titles, summaries, directors, genres, and cast members locally, returning matching records instantly with a 300ms debounce.
+- **Glassmorphism UI**: Beautiful dark cinematic dashboard layout with Outfit/Inter typography, neon purple/pink highlights, and theater-ambiance backdrop gradients.
+- **Interactive Carousel & Cards**: Custom rating circle indicators color-coded by vote score, smooth scale/glow hover effects, and lazy-loaded poster image cards.
+- **Modern Dialog Modals**: Uses native HTML5 `<dialog>` elements with the modern `closedby="any"` attribute for dismiss-on-click-outside, paired with a custom script fallback to support older runtimes (like Safari).
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🛠️ Tech Stack
 
-## Expanding the ESLint configuration
+- **Core Library**: React (v19)
+- **Bundler/Dev Server**: Vite (v8)
+- **Icons**: Lucide React
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
-# CINIVERSE
+---
+
+## 🚀 Getting Started
+
+To launch the dev server locally, open your terminal, navigate to the folder, and run:
+
+```bash
+cd "DAY17 -- MOVIES SEARCH ENGINEE"
+npm run dev
+```
+
+The application will launch on your local host (usually `http://localhost:5173`). Search for movies, filter by genre, and click cards to open details modal.
